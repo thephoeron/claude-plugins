@@ -14,8 +14,8 @@
       "source": {
         "source": "github",
         "repo": "thephoeron/common-lisp-for-the-trees",
-        "ref": "v0.2.0",
-        "sha": "7d45e9969d202e97cf2c805f9cc04d4067a8e5f1"
+        "ref": "v1.0.0",
+        "sha": "6e032dd8984b557c8c185caec1a6c7498fdb8e3f"
       }
     }
   ]
