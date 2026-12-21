@@ -1,0 +1,22 @@
+{
+  "name": "thephoeron",
+  "description": "The Phoeron's public Claude plugins.",
+  "owner": {
+    "name": "\"the Phoeron\" Colin J.E. Lupton",
+    "url": "https://github.com/thephoeron"
+  },
+  "plugins": [
+    {
+      "name": "common-lisp-for-the-trees",
+      "description": "Targeted skills for each part of the Common Lisp ecosystem: the ANSI standard and house style, implementations, package managers, build tools, portability layers, testing, editors and delivery.",
+      "category": "programming",
+      "tags": ["common-lisp", "lisp"],
+      "source": {
+        "source": "github",
+        "repo": "thephoeron/common-lisp-for-the-trees",
+        "ref": "v0.1.0",
+        "sha": "927b2c477451e56e1d0896e1a8af78ec7dca2748"
+      }
+    }
+  ]
+}
