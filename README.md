@@ -21,7 +21,7 @@ On Claude Code 2.1.275 or later, one command does both:
 
 | Plugin | Repository | Release | What it covers |
 |---|---|---|---|
-| `common-lisp-for-the-trees` | [thephoeron/common-lisp-for-the-trees](https://github.com/thephoeron/common-lisp-for-the-trees) | `v1.0.0` | Skills for the Common Lisp ecosystem: the ANSI standard and house style, implementations, package managers and tools |
+| `common-lisp-for-the-trees` | [thephoeron/common-lisp-for-the-trees](https://github.com/thephoeron/common-lisp-for-the-trees) | `v1.0.1` | Skills for the Common Lisp ecosystem: the ANSI standard and house style, implementations, package managers and tools |
 
 ## Releasing a plugin
 
